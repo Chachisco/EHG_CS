@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EHG_CS.Core/EHG_CS.Core.csproj" />
+  <Project Path="EHG_CS.Windows/EHG_CS.Windows.csproj" />
+</Solution>
